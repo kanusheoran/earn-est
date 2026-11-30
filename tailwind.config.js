@@ -89,9 +89,11 @@ export default {
         }
       },
       fontFamily: {
+        display: ['"Space Grotesk"', '"Plus Jakarta Sans"', 'sans-serif'],
         serif: ['"DM Serif Display"', 'Playfair Display', 'Georgia', 'serif'],
         sans: ['"Plus Jakarta Sans"', 'Inter', 'system-ui', 'sans-serif'],
         handwriting: ['"Caveat"', 'cursive', 'sans-serif'],
+        mono: ['"Space Mono"', '"JetBrains Mono"', 'monospace'],
       },
       borderRadius: {
         'xl': '14px',
