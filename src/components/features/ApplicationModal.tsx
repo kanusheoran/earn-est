@@ -96,7 +96,7 @@ export const ApplicationModal: React.FC<ApplicationModalProps> = ({
             <div>
               <span className="text-mutedGray text-[11px]">Estimated Work:</span>
               <p className="font-semibold text-charcoal-900">
-                ~{opportunity.estimatedHours} hrs (${opportunity.compensation})
+                ~{opportunity.estimatedHours} hrs (₹{opportunity.compensation.toLocaleString('en-IN')})
               </p>
             </div>
           </div>

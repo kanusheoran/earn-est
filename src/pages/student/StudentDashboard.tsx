@@ -63,24 +63,22 @@ export const StudentDashboard: React.FC = () => {
     <div className="space-y-7 max-w-6xl mx-auto animate-in fade-in duration-200">
       
       {/* 1. Header with greeting and warm tone */}
-      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-2 border-b border-lavender-200/80">
+      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-3 border-b border-rose-100">
         <div>
-          <div className="flex items-center gap-2">
-            <h1 className="text-2xl sm:text-3xl font-serif font-bold text-charcoal-900">
+          <div className="flex items-center gap-2.5">
+            <h1 className="text-2xl sm:text-3xl font-display font-extrabold text-[#0F172A]">
               Good afternoon, {currentStudent.name.split(' ')[0]}
             </h1>
-            <span className="font-handwriting text-xl text-forest-600 hidden sm:inline">
-              Welcome back ✦
-            </span>
+            <span className="text-[#FF3366] text-xl font-bold hidden sm:inline">✦</span>
           </div>
-          <p className="text-xs sm:text-sm text-mutedGray mt-0.5">
+          <p className="text-xs sm:text-sm text-slate-600 mt-0.5">
             Here's where your academic safeguards and earnings stand this month.
           </p>
         </div>
 
         <div className="flex items-center gap-2">
-          <span className="px-3 py-1 rounded-full bg-sage-200 text-forest-700 font-bold text-xs border border-sage-300 flex items-center gap-1.5">
-            <ShieldCheck className="w-3.5 h-3.5 text-forest-600" />
+          <span className="px-3.5 py-1.5 rounded-full bg-emerald-50 text-emerald-700 font-bold text-xs border border-emerald-200 flex items-center gap-1.5">
+            <ShieldCheck className="w-3.5 h-3.5 text-emerald-600" />
             <span>Safeguards Active</span>
           </span>
         </div>
@@ -131,7 +129,7 @@ export const StudentDashboard: React.FC = () => {
           <div className="flex items-center gap-2">
             <ShieldCheck className="w-5 h-5 text-forest-600" />
             <div>
-              <h3 className="text-sm font-serif font-bold text-charcoal-900">Academic Standing & Safeguards</h3>
+              <h3 className="text-sm font-display font-bold text-charcoal-900">Academic Standing & Safeguards</h3>
               <p className="text-[11px] text-mutedGray">Enforced automatically to safeguard study priority</p>
             </div>
           </div>
@@ -165,15 +163,14 @@ export const StudentDashboard: React.FC = () => {
                 {currentStudent.monthlyHoursWorked} / {hourCap} hrs ({hourPercentage}%)
               </span>
             </div>
-            {/* Progress Bar */}
-            <div className="w-full bg-ivory-200 h-2 rounded-full overflow-hidden mt-2">
+            <div className="w-full bg-rose-100/70 h-2 rounded-full overflow-hidden mt-2">
               <div
                 className={`h-full rounded-full transition-all ${
                   hourPercentage >= 100 
-                    ? 'bg-rose-500' 
+                    ? 'bg-rose-600' 
                     : hourPercentage >= 75 
-                    ? 'bg-peach-300' 
-                    : 'bg-forest-600'
+                    ? 'bg-amber-500' 
+                    : 'bg-[#FF3366]'
                 }`}
                 style={{ width: `${hourPercentage}%` }}
               />
@@ -194,7 +191,7 @@ export const StudentDashboard: React.FC = () => {
       <div className="space-y-3.5 pt-2">
         <div className="flex items-center justify-between">
           <div>
-            <h2 className="text-lg font-serif font-bold text-charcoal-900">
+            <h2 className="text-lg font-display font-bold text-charcoal-900">
               Recommended Opportunities
             </h2>
             <p className="text-xs text-mutedGray">Handpicked based on your verified skills & available study hours</p>
@@ -217,7 +214,7 @@ export const StudentDashboard: React.FC = () => {
 
       {/* 5. Recent Activity (Max 3 Items) */}
       <div className="space-y-3 pt-2">
-        <h2 className="text-lg font-serif font-bold text-charcoal-900">
+        <h2 className="text-lg font-display font-bold text-charcoal-900">
           Recent Activity
         </h2>
 

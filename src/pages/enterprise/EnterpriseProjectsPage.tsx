@@ -81,7 +81,7 @@ export const EnterpriseProjectsPage: React.FC = () => {
               <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 text-xs">
                 <div className="p-3 rounded-2xl bg-white border border-lavender-200">
                   <span className="text-mutedGray text-[10px] uppercase font-bold">Stipend Budget</span>
-                  <div className="font-serif font-bold text-forest-700 text-base mt-0.5">${proj.paymentAmount}</div>
+                  <div className="font-display font-bold text-forest-700 text-base mt-0.5 tabular-nums">₹{proj.paymentAmount.toLocaleString('en-IN')}</div>
                 </div>
 
                 <div className="p-3 rounded-2xl bg-white border border-lavender-200">

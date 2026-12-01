@@ -22,10 +22,10 @@ export const PublicFooter: React.FC = () => {
 
           {/* Stakeholder Portals */}
           <div className="space-y-3">
-            <h4 className="text-xs font-bold uppercase tracking-wider text-charcoal-900 font-sans">
+            <h4 className="text-xs font-bold uppercase tracking-wider text-charcoal-900 font-display">
               Stakeholders
             </h4>
-            <ul className="space-y-2 text-xs">
+            <ul className="space-y-2 text-xs font-medium">
               <li>
                 <Link to="/student/login" className="hover:text-plum-600 transition-colors flex items-center gap-1">
                   <span>Student Portal</span>
@@ -59,10 +59,10 @@ export const PublicFooter: React.FC = () => {
 
           {/* Platform Exploration */}
           <div className="space-y-3">
-            <h4 className="text-xs font-bold uppercase tracking-wider text-charcoal-900 font-sans">
+            <h4 className="text-xs font-bold uppercase tracking-wider text-charcoal-900 font-display">
               Platform
             </h4>
-            <ul className="space-y-2 text-xs">
+            <ul className="space-y-2 text-xs font-medium">
               <li>
                 <a href="#how-it-works" className="hover:text-plum-600 transition-colors">
                   How It Works
@@ -91,10 +91,10 @@ export const PublicFooter: React.FC = () => {
 
           {/* Academic Safeguards / Trust */}
           <div className="space-y-3">
-            <h4 className="text-xs font-bold uppercase tracking-wider text-charcoal-900 font-sans">
+            <h4 className="text-xs font-bold uppercase tracking-wider text-charcoal-900 font-display">
               Academic Policy
             </h4>
-            <ul className="space-y-2 text-xs text-mutedGray">
+            <ul className="space-y-2 text-xs font-medium text-mutedGray">
               <li>Standard 20h Monthly Cap</li>
               <li>7.0 / 10.0 Minimum CGPA Benchmark</li>
               <li>Verified Bank & UPI Receipts Only</li>

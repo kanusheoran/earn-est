@@ -12,35 +12,38 @@ export const BrandLogo: React.FC<BrandLogoProps> = ({
   className = '',
   size = 'md',
   showTagline = false,
-  linkTo = '/'
+  linkTo = '/',
 }) => {
   const iconSizes = {
-    sm: 'w-7 h-7 text-xs',
-    md: 'w-9 h-9 text-sm',
-    lg: 'w-12 h-12 text-base',
+    sm: 'w-8 h-8 text-sm',
+    md: 'w-10 h-10 text-lg',
+    lg: 'w-12 h-12 text-xl',
   };
 
   const textSizes = {
-    sm: 'text-lg',
-    md: 'text-2xl',
-    lg: 'text-3xl',
+    sm: 'text-base',
+    md: 'text-base',
+    lg: 'text-xl',
   };
 
   const content = (
-    <div className={`flex items-center gap-2.5 group ${className}`}>
-      {/* Brand Icon: Editorial stamp with stylized 'E' and organic leaf/sprout accent */}
-      <div className={`${iconSizes[size]} relative rounded-2xl bg-forest-700 text-ivory-100 flex items-center justify-center font-serif font-bold shadow-soft transition-transform group-hover:scale-105 duration-200 border border-forest-600`}>
-        <span className="relative z-10 text-ivory-100 font-serif">E</span>
-        <span className="absolute -top-1 -right-1 w-3 h-3 rounded-full bg-citron-300 border-2 border-white"></span>
+    <div className={`flex items-center gap-3 group ${className}`}>
+      {/* Unified Brand Mark matching Landing Page */}
+      <div
+        className={`${iconSizes[size]} rounded-xl bg-[#0F172A] text-white flex items-center justify-center font-display font-extrabold tracking-tighter shadow-sm group-hover:scale-105 transition-transform duration-200 shrink-0`}
+      >
+        E<span className="text-[#FF3366]">.</span>
       </div>
 
       <div className="flex flex-col">
-        <span className={`font-serif tracking-tight text-charcoal-900 leading-none font-semibold ${textSizes[size]}`}>
+        <span
+          className={`font-display font-extrabold tracking-tight text-[#0F172A] leading-tight ${textSizes[size]}`}
+        >
           Earnest
         </span>
         {showTagline && (
-          <span className="text-[10px] font-sans font-bold text-forest-700 tracking-wider uppercase mt-0.5">
-            Skills · Work · Earnings
+          <span className="text-[11px] font-sans font-medium text-slate-500 tracking-wide">
+            University Micro-Work Platform
           </span>
         )}
       </div>
@@ -49,7 +52,10 @@ export const BrandLogo: React.FC<BrandLogoProps> = ({
 
   if (linkTo) {
     return (
-      <Link to={linkTo} className="inline-flex focus:outline-none focus:ring-2 focus:ring-forest-400 rounded-lg">
+      <Link
+        to={linkTo}
+        className="inline-flex focus:outline-none focus:ring-2 focus:ring-[#FF3366]/40 rounded-xl"
+      >
         {content}
       </Link>
     );

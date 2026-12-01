@@ -100,14 +100,14 @@ export const EarningsPage: React.FC = () => {
             <AreaChart data={chartData} margin={{ top: 5, right: 10, left: -10, bottom: 0 }}>
               <defs>
                 <linearGradient id="colorForest" x1="0" y1="0" x2="0" y2="1">
-                  <stop offset="5%" stopColor="#245747" stopOpacity={0.25} />
-                  <stop offset="95%" stopColor="#245747" stopOpacity={0.0} />
+                  <stop offset="5%" stopColor="#FF3366" stopOpacity={0.25} />
+                  <stop offset="95%" stopColor="#FF3366" stopOpacity={0.0} />
                 </linearGradient>
               </defs>
-              <CartesianGrid strokeDasharray="3 3" stroke="#F5EFE3" vertical={false} />
-              <XAxis dataKey="month" stroke="#726B73" fontSize={11} tickLine={false} />
+              <CartesianGrid strokeDasharray="3 3" stroke="#E2E8F0" vertical={false} />
+              <XAxis dataKey="month" stroke="#475569" fontSize={11} tickLine={false} />
               <YAxis 
-                stroke="#726B73" 
+                stroke="#475569" 
                 fontSize={11} 
                 tickLine={false} 
                 tickFormatter={(val) => `₹${val / 1000}k`}
@@ -117,12 +117,12 @@ export const EarningsPage: React.FC = () => {
                 contentStyle={{
                   backgroundColor: '#FFFFFF',
                   borderRadius: '16px',
-                  border: '1px solid #DCE8DA',
+                  border: '1px solid #FECDD6',
                   fontSize: '12px',
-                  boxShadow: '0 4px 12px rgba(36, 87, 71, 0.08)'
+                  boxShadow: '0 4px 12px rgba(15, 23, 42, 0.08)'
                 }}
               />
-              <Area type="monotone" dataKey="amount" stroke="#245747" strokeWidth={2.5} fill="url(#colorForest)" name="Earnings (₹)" />
+              <Area type="monotone" dataKey="amount" stroke="#FF3366" strokeWidth={2.5} fill="url(#colorForest)" name="Earnings (₹)" />
             </AreaChart>
           </ResponsiveContainer>
         </div>

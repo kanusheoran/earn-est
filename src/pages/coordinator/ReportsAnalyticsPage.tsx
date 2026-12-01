@@ -51,10 +51,10 @@ export const ReportsAnalyticsPage: React.FC = () => {
 
   // Department distribution
   const deptData = [
-    { name: 'Computer Science', value: 42, color: '#795C78' },
-    { name: 'Visual Design', value: 28, color: '#245747' },
-    { name: 'Business & Finance', value: 16, color: '#F4C4AF' },
-    { name: 'Data Science & AI', value: 14, color: '#F2D477' },
+    { name: 'Computer Science', value: 42, color: '#FF3366' },
+    { name: 'Visual Design', value: 28, color: '#059669' },
+    { name: 'Business & Finance', value: 16, color: '#7C3AED' },
+    { name: 'Data Science & AI', value: 14, color: '#F59E0B' },
   ];
 
   const handleExportCSV = () => {
@@ -182,19 +182,19 @@ export const ReportsAnalyticsPage: React.FC = () => {
           <div className="h-72 w-full pt-2">
             <ResponsiveContainer width="100%" height="100%">
               <LineChart data={monthlyTrends} margin={{ top: 10, right: 10, left: -10, bottom: 0 }}>
-                <CartesianGrid strokeDasharray="3 3" stroke="#F1EBEF" vertical={false} />
-                <XAxis dataKey="month" stroke="#777078" fontSize={11} tickLine={false} />
-                <YAxis stroke="#777078" fontSize={11} tickLine={false} />
+                <CartesianGrid strokeDasharray="3 3" stroke="#E2E8F0" vertical={false} />
+                <XAxis dataKey="month" stroke="#475569" fontSize={11} tickLine={false} />
+                <YAxis stroke="#475569" fontSize={11} tickLine={false} />
                 <Tooltip
                   contentStyle={{
                     backgroundColor: '#FFFFFF',
                     borderRadius: '16px',
-                    border: '1px solid #DCCBD9',
+                    border: '1px solid #E9D5FF',
                     fontSize: '12px',
                   }}
                 />
-                <Line type="monotone" dataKey="earnings" stroke="#795C78" strokeWidth={3} dot={{ r: 4 }} name="Total Payout ($)" />
-                <Line type="monotone" dataKey="hours" stroke="#245747" strokeWidth={2.5} dot={{ r: 4 }} name="Work Hours Logged" />
+                <Line type="monotone" dataKey="earnings" stroke="#FF3366" strokeWidth={3} dot={{ r: 4 }} name="Total Payout (₹)" />
+                <Line type="monotone" dataKey="hours" stroke="#059669" strokeWidth={2.5} dot={{ r: 4 }} name="Work Hours Logged" />
               </LineChart>
             </ResponsiveContainer>
           </div>

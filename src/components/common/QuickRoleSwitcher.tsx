@@ -38,10 +38,10 @@ export const QuickRoleSwitcher: React.FC = () => {
   };
 
   return (
-    <div className="fixed bottom-4 left-4 z-40">
+    <div className="fixed bottom-4 right-4 z-40">
       {/* Dropdown panel */}
       {isOpen && (
-        <div className="mb-2 w-80 rounded-2xl bg-white border border-lavender-200 shadow-soft-lg p-3 text-xs space-y-3 animate-in fade-in slide-in-from-bottom-2">
+        <div className="mb-2 w-80 rounded-2xl bg-white border border-lavender-200 shadow-soft-lg p-3 text-xs space-y-3 animate-in fade-in slide-in-from-bottom-2 ml-auto">
           <div className="flex items-center justify-between pb-2 border-b border-ivory-200">
             <div>
               <span className="font-semibold text-charcoal-900">Prototype Role Switcher</span>
@@ -66,10 +66,10 @@ export const QuickRoleSwitcher: React.FC = () => {
             <div className="space-y-1">
               {allStudents.map(std => {
                 const isCurrent = currentRole === 'student' && currentStudent.id === std.id;
-                let statusPill = 'Eligible (12h)';
-                if (std.cgpa < 3.0) statusPill = 'CGPA Restrained';
-                else if (std.monthlyHoursWorked >= 20) statusPill = 'Cap Reached (21h)';
-                else if (std.monthlyHoursWorked >= 18) statusPill = 'Near Cap (18h)';
+                let statusPill = `${std.monthlyHoursWorked}h / 20h`;
+                if (std.cgpa < 7.0) statusPill = `Hold (CGPA ${std.cgpa.toFixed(1)})`;
+                else if (std.monthlyHoursWorked >= 20) statusPill = `Cap Reached (${std.monthlyHoursWorked}h)`;
+                else if (std.monthlyHoursWorked >= 18) statusPill = `Near Cap (${std.monthlyHoursWorked}h)`;
 
                 return (
                   <button
@@ -109,7 +109,7 @@ export const QuickRoleSwitcher: React.FC = () => {
             >
               <div>
                 <div className="font-medium flex items-center gap-1.5">
-                  <span>Dr. Aris Thorne</span>
+                  <span>Dr. Ananya Bhatt</span>
                   {currentRole === 'coordinator' && <Check className="w-3 h-3 text-forest-600" />}
                 </div>
                 <div className="text-[10px] text-mutedGray">University Safeguards Administrator</div>
@@ -134,10 +134,10 @@ export const QuickRoleSwitcher: React.FC = () => {
             >
               <div>
                 <div className="font-medium flex items-center gap-1.5">
-                  <span>ABC Technologies</span>
+                  <span>Infosys BPM</span>
                   {currentRole === 'enterprise' && <Check className="w-3 h-3 text-charcoal-800" />}
                 </div>
-                <div className="text-[10px] text-mutedGray">Marcus Vance (Talent Lead)</div>
+                <div className="text-[10px] text-mutedGray">Vikram Mehta (Talent Lead)</div>
               </div>
               <span className="text-[10px] px-1.5 py-0.5 rounded-full bg-white border border-mutedGray-border/60 text-mutedGray">
                 Partner
@@ -150,7 +150,7 @@ export const QuickRoleSwitcher: React.FC = () => {
       {/* Floating Trigger Pill */}
       <button
         onClick={() => setIsOpen(!isOpen)}
-        className="flex items-center gap-2 px-3.5 py-2 rounded-full bg-white border border-lavender-300 shadow-soft-lg hover:shadow-md text-charcoal-800 text-xs font-medium transition-all hover:bg-lavender-50"
+        className="ml-auto flex items-center gap-2 px-3.5 py-2 rounded-full bg-white border border-lavender-300 shadow-soft-lg hover:shadow-md text-charcoal-800 text-xs font-medium transition-all hover:bg-lavender-50"
       >
         <div className="w-2 h-2 rounded-full bg-forest-500 animate-pulse" />
         <span>

@@ -96,7 +96,7 @@ export const LandingPage: React.FC = () => {
   ];
 
   return (
-    <div className="min-h-screen bg-[#FFFDF9] text-[#1E1B4B] font-sans antialiased selection:bg-[#FFE4E8] selection:text-[#FF3366]">
+    <div className="min-h-screen bg-[#FFFDF9] text-[#0F172A] font-sans antialiased selection:bg-[#FFE4E8] selection:text-[#FF3366]">
       
       {/* ================= HEADER / NAVBAR ================= */}
       <header className="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-gray-100/90 transition-all">
@@ -104,14 +104,14 @@ export const LandingPage: React.FC = () => {
           
           {/* Logo: Earnest (SH-inspired typography & badge) */}
           <Link to="/" className="flex items-center gap-3 group">
-            <div className="w-10 h-10 rounded-xl bg-[#0F172A] text-white flex items-center justify-center font-bold text-lg tracking-tighter shadow-sm group-hover:scale-105 transition-transform">
+            <div className="w-10 h-10 rounded-xl bg-[#0F172A] text-white flex items-center justify-center font-display font-extrabold text-lg tracking-tighter shadow-sm group-hover:scale-105 transition-transform">
               E<span className="text-[#FF3366]">.</span>
             </div>
             <div className="flex flex-col">
-              <span className="font-extrabold text-base text-[#0F172A] leading-tight tracking-tight">
+              <span className="font-display font-extrabold text-base text-[#0F172A] leading-tight tracking-tight">
                 Earnest
               </span>
-              <span className="text-[11px] font-semibold text-gray-400 tracking-wide">
+              <span className="text-[11px] font-medium text-gray-500 tracking-wide">
                 University Micro-Work Platform
               </span>
             </div>
@@ -184,7 +184,7 @@ export const LandingPage: React.FC = () => {
                 </div>
 
                 {/* Big Bold Headline */}
-                <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-[#0F172A] tracking-tight leading-[1.15]">
+                <h1 className="font-display text-4xl sm:text-5xl lg:text-6xl font-extrabold text-[#0F172A] tracking-tight leading-[1.1]">
                   Where campus talent earns & learns — with <br />
                   <span className="text-[#FF3366]">zero study compromise</span>
                 </h1>
@@ -370,7 +370,7 @@ export const LandingPage: React.FC = () => {
                   </div>
 
                   <div>
-                    <h3 className="font-extrabold text-xl text-[#0F172A]">
+                    <h3 className="font-display font-extrabold text-xl text-[#0F172A]">
                       Priya Sharma
                     </h3>
                     <p className="text-xs font-semibold text-[#FF3366] mt-0.5">
@@ -412,7 +412,7 @@ export const LandingPage: React.FC = () => {
                   
                   {/* Heading with Hand-Drawn Squiggle Underline */}
                   <div className="relative inline-block mt-1">
-                    <h2 className="text-3xl sm:text-4xl font-extrabold text-[#0F172A] tracking-tight">
+                    <h2 className="font-display text-3xl sm:text-4xl font-extrabold text-[#0F172A] tracking-tight">
                       Protecting your degree with purpose
                     </h2>
                     <svg className="w-full h-3 mt-1" viewBox="0 0 300 12" fill="none">
@@ -439,7 +439,7 @@ export const LandingPage: React.FC = () => {
                       <IndianRupee className="w-4 h-4" />
                     </div>
                     <div>
-                      <div className="text-xl font-extrabold text-[#0F172A]">₹12.5L+</div>
+                      <div className="font-display text-xl font-extrabold text-[#0F172A] tabular-nums">₹12.5L+</div>
                       <div className="text-[11px] font-semibold text-gray-500">Stipends Disbursed</div>
                     </div>
                   </div>
@@ -450,7 +450,7 @@ export const LandingPage: React.FC = () => {
                       <GraduationCap className="w-4 h-4" />
                     </div>
                     <div>
-                      <div className="text-xl font-extrabold text-[#0F172A]">500+</div>
+                      <div className="font-display text-xl font-extrabold text-[#0F172A] tabular-nums">500+</div>
                       <div className="text-[11px] font-semibold text-gray-500">Campus Freelancers</div>
                     </div>
                   </div>
@@ -461,7 +461,7 @@ export const LandingPage: React.FC = () => {
                       <Building2 className="w-4 h-4" />
                     </div>
                     <div>
-                      <div className="text-xl font-extrabold text-[#0F172A]">120+</div>
+                      <div className="font-display text-xl font-extrabold text-[#0F172A] tabular-nums">120+</div>
                       <div className="text-[11px] font-semibold text-gray-500">Enterprise Roles</div>
                     </div>
                   </div>
@@ -472,7 +472,7 @@ export const LandingPage: React.FC = () => {
                       <ShieldCheck className="w-4 h-4" />
                     </div>
                     <div>
-                      <div className="text-xl font-extrabold text-[#0F172A]">99.2%</div>
+                      <div className="font-display text-xl font-extrabold text-[#0F172A] tabular-nums">99.2%</div>
                       <div className="text-[11px] font-semibold text-gray-500">Safeguard Adherence</div>
                     </div>
                   </div>
@@ -502,7 +502,7 @@ export const LandingPage: React.FC = () => {
                 <span className="text-xs font-bold uppercase tracking-wider text-[#FF3366]">
                   What Students Do
                 </span>
-                <h2 className="text-3xl sm:text-4xl font-extrabold text-[#0F172A] tracking-tight mt-1 flex items-center gap-2">
+                <h2 className="font-display text-3xl sm:text-4xl font-extrabold text-[#0F172A] tracking-tight mt-1 flex items-center gap-2">
                   <span>Domains we support</span>
                   <span className="text-[#FF3366] text-2xl font-bold">✦</span>
                 </h2>
@@ -525,7 +525,7 @@ export const LandingPage: React.FC = () => {
                       <div className={`w-12 h-12 rounded-2xl flex items-center justify-center shadow-xs ${item.iconColor}`}>
                         <Icon className="w-6 h-6" />
                       </div>
-                      <h3 className="text-lg font-bold text-[#0F172A]">
+                      <h3 className="font-display text-lg font-bold text-[#0F172A]">
                         {item.title}
                       </h3>
                       <p className="text-xs text-gray-600 leading-relaxed font-sans">
@@ -573,7 +573,7 @@ export const LandingPage: React.FC = () => {
                 
                 {/* Heading with Hand-Drawn Stroke Underline */}
                 <div className="relative inline-block mt-1">
-                  <h2 className="text-3xl sm:text-4xl font-extrabold text-[#0F172A] tracking-tight">
+                  <h2 className="font-display text-3xl sm:text-4xl font-extrabold text-[#0F172A] tracking-tight">
                     Featured Opportunities
                   </h2>
                   <svg className="w-full h-3 mt-0.5" viewBox="0 0 200 10" fill="none">
@@ -646,7 +646,7 @@ export const LandingPage: React.FC = () => {
                         <span className="text-[10px] font-bold uppercase tracking-wider text-gray-400">
                           {opp.organizationName} · {opp.workArrangement}
                         </span>
-                        <h3 className="text-base font-bold text-[#0F172A] line-clamp-1">
+                        <h3 className="font-display text-base font-bold text-[#0F172A] line-clamp-1">
                           {opp.title}
                         </h3>
                         <p className="text-xs text-gray-600 leading-relaxed line-clamp-2 font-sans">
@@ -694,7 +694,7 @@ export const LandingPage: React.FC = () => {
               <span className="text-xs font-bold uppercase tracking-wider text-gray-400">
                 Tailored Campus Architecture
               </span>
-              <h2 className="text-2xl sm:text-3xl font-extrabold text-[#0F172A]">
+              <h2 className="font-display text-2xl sm:text-3xl font-extrabold text-[#0F172A]">
                 Three Connected Campus Portals
               </h2>
               <p className="text-xs sm:text-sm text-gray-500">
@@ -709,7 +709,7 @@ export const LandingPage: React.FC = () => {
                   <div className="w-10 h-10 rounded-2xl bg-white text-[#FF3366] flex items-center justify-center font-bold shadow-xs">
                     <GraduationCap className="w-5 h-5" />
                   </div>
-                  <h3 className="text-lg font-bold text-[#0F172A]">Student Portal</h3>
+                  <h3 className="font-display text-lg font-bold text-[#0F172A]">Student Portal</h3>
                   <p className="text-xs text-gray-600 leading-relaxed font-sans">
                     Find pre-screened micro-projects matching your academic discipline and semester schedule. Log milestone hours and track your safe 20h limit.
                   </p>
@@ -728,7 +728,7 @@ export const LandingPage: React.FC = () => {
                   <div className="w-10 h-10 rounded-2xl bg-white text-purple-700 flex items-center justify-center font-bold shadow-xs">
                     <ShieldCheck className="w-5 h-5" />
                   </div>
-                  <h3 className="text-lg font-bold text-[#0F172A]">University Coordinator</h3>
+                  <h3 className="font-display text-lg font-bold text-[#0F172A]">University Coordinator</h3>
                   <p className="text-xs text-gray-600 leading-relaxed font-sans">
                     Enforce the 7.0 CGPA standard, audit student earnings vouchers before payout release, and export UGC/AICTE compliance reports with one click.
                   </p>
@@ -747,7 +747,7 @@ export const LandingPage: React.FC = () => {
                   <div className="w-10 h-10 rounded-2xl bg-[#0F172A] text-white flex items-center justify-center font-bold shadow-xs">
                     <Building2 className="w-5 h-5" />
                   </div>
-                  <h3 className="text-lg font-bold text-[#0F172A]">Enterprise Partner Hub</h3>
+                  <h3 className="font-display text-lg font-bold text-[#0F172A]">Enterprise Partner Hub</h3>
                   <p className="text-xs text-gray-600 leading-relaxed font-sans">
                     Post defined deliverables for pre-screened Indian campus talent, review candidate portfolios, manage milestones, and fund protected escrow.
                   </p>
@@ -772,7 +772,7 @@ export const LandingPage: React.FC = () => {
                 
                 {/* Left Side: Headline & Button */}
                 <div className="md:col-span-7 space-y-6 text-left">
-                  <h2 className="text-3xl sm:text-4xl font-extrabold text-[#0F172A] leading-tight tracking-tight">
+                  <h2 className="font-display text-3xl sm:text-4xl font-extrabold text-[#0F172A] leading-tight tracking-tight">
                     Ready to join India's campus network? <br />
                     Let's build{' '}
                     <span className="relative inline-block text-[#FF3366]">
@@ -858,29 +858,29 @@ export const LandingPage: React.FC = () => {
 
       </main>
 
-      {/* ================= DARK MIDNIGHT FOOTER (Exact Layout from Image) ================= */}
-      <footer id="contact" className="bg-[#0B1120] text-white pt-16 pb-12 relative overflow-hidden">
+      {/* ================= DARK MIDNIGHT FOOTER ================= */}
+      <footer id="contact" className="bg-[#0B1120] text-white pt-16 pb-12 relative overflow-hidden font-sans">
         
         <div className="max-w-6xl mx-auto px-4 sm:px-6">
-          <div className="grid grid-cols-1 md:grid-cols-12 gap-10 pb-12 border-b border-gray-800">
+          <div className="grid grid-cols-1 md:grid-cols-12 gap-10 pb-12 border-b border-gray-800/80">
             
-            {/* Column 1: Brand Info */}
+            {/* Column 1: Brand Info (matches header typography exactly) */}
             <div className="md:col-span-4 space-y-4">
-              <div className="flex items-center gap-3">
-                <div className="w-10 h-10 rounded-xl bg-white text-[#0B1120] flex items-center justify-center font-bold text-lg tracking-tighter">
+              <Link to="/" className="inline-flex items-center gap-3 group">
+                <div className="w-10 h-10 rounded-xl bg-white text-[#0B1120] flex items-center justify-center font-display font-extrabold text-lg tracking-tighter shadow-sm group-hover:scale-105 transition-transform">
                   E<span className="text-[#FF3366]">.</span>
                 </div>
-                <div>
-                  <h3 className="font-extrabold text-base text-white leading-tight">
+                <div className="flex flex-col">
+                  <span className="font-display font-extrabold text-base text-white leading-tight tracking-tight">
                     Earnest
-                  </h3>
-                  <p className="text-xs text-gray-400">
-                    Your skills. Your work. Your earnings.
-                  </p>
+                  </span>
+                  <span className="text-[11px] font-medium text-gray-400 tracking-wide">
+                    University Micro-Work Platform
+                  </span>
                 </div>
-              </div>
+              </Link>
 
-              <p className="text-xs text-gray-400 leading-relaxed max-w-sm font-sans">
+              <p className="text-xs text-gray-400 leading-relaxed max-w-sm">
                 India's premier university student micro-freelancing platform. Connecting college talent with verified enterprises under automated faculty safeguards.
               </p>
 
@@ -899,11 +899,11 @@ export const LandingPage: React.FC = () => {
             </div>
 
             {/* Column 2: Quick Links */}
-            <div className="md:col-span-2 space-y-3">
-              <h4 className="text-xs font-bold uppercase tracking-wider text-gray-300">
+            <div className="md:col-span-2 space-y-3.5">
+              <h4 className="font-display text-xs font-bold uppercase tracking-wider text-white">
                 Quick Links
               </h4>
-              <ul className="space-y-2 text-xs text-gray-400">
+              <ul className="space-y-2.5 text-xs font-medium text-gray-400">
                 <li><a href="#home" className="hover:text-white transition-colors">Home</a></li>
                 <li><a href="#safeguards" className="hover:text-white transition-colors">Safeguards</a></li>
                 <li><a href="#services" className="hover:text-white transition-colors">Domains</a></li>
@@ -913,11 +913,11 @@ export const LandingPage: React.FC = () => {
             </div>
 
             {/* Column 3: Stakeholders */}
-            <div className="md:col-span-3 space-y-3">
-              <h4 className="text-xs font-bold uppercase tracking-wider text-gray-300">
+            <div className="md:col-span-3 space-y-3.5">
+              <h4 className="font-display text-xs font-bold uppercase tracking-wider text-white">
                 Stakeholders
               </h4>
-              <ul className="space-y-2 text-xs text-gray-400">
+              <ul className="space-y-2.5 text-xs font-medium text-gray-400">
                 <li><Link to="/student/login" className="hover:text-white transition-colors">Student Portal</Link></li>
                 <li><Link to="/coordinator/login" className="hover:text-white transition-colors">University Coordinator Portal</Link></li>
                 <li><Link to="/enterprise/login" className="hover:text-white transition-colors">Enterprise Partner Portal</Link></li>
@@ -926,32 +926,32 @@ export const LandingPage: React.FC = () => {
             </div>
 
             {/* Column 4: Compliance & Safeguards */}
-            <div className="md:col-span-3 space-y-3">
-              <h4 className="text-xs font-bold uppercase tracking-wider text-gray-300">
+            <div className="md:col-span-3 space-y-3.5">
+              <h4 className="font-display text-xs font-bold uppercase tracking-wider text-white">
                 Campus Safeguards
               </h4>
-              <div className="space-y-2 text-xs text-gray-400">
-                <p className="flex items-center gap-1.5 text-gray-300">
-                  <ShieldCheck className="w-4 h-4 text-[#FF3366]" />
+              <ul className="space-y-2.5 text-xs font-medium text-gray-400">
+                <li className="flex items-center gap-2">
+                  <ShieldCheck className="w-4 h-4 text-[#FF3366] shrink-0" />
                   <span>20h Monthly Cap Enforced</span>
-                </p>
-                <p className="flex items-center gap-1.5 text-gray-300">
-                  <GraduationCap className="w-4 h-4 text-[#FF3366]" />
+                </li>
+                <li className="flex items-center gap-2">
+                  <GraduationCap className="w-4 h-4 text-[#FF3366] shrink-0" />
                   <span>7.0 CGPA Minimum Cutoff</span>
-                </p>
-                <p className="flex items-center gap-1.5 text-gray-300">
-                  <IndianRupee className="w-4 h-4 text-[#FF3366]" />
+                </li>
+                <li className="flex items-center gap-2">
+                  <IndianRupee className="w-4 h-4 text-[#FF3366] shrink-0" />
                   <span>Direct UPI & NEFT Disbursements</span>
-                </p>
-              </div>
+                </li>
+              </ul>
             </div>
 
           </div>
 
           {/* Bottom Copyright */}
-          <div className="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-gray-500 gap-4">
+          <div className="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs font-medium text-gray-400 gap-4">
             <p>© {new Date().getFullYear()} Earnest Campus Freelance Ecosystem. Built for Indian Universities.</p>
-            <p className="flex items-center gap-1">
+            <p>
               Aligned with AICTE & UGC student work-learning guidelines.
             </p>
           </div>
