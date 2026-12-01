@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { Link } from 'react-router-dom';
 import { Menu } from 'lucide-react';
 import { useApp } from '../../context/AppContext';
 import { StudentSidebar } from './StudentSidebar';
@@ -81,9 +82,13 @@ export const PortalLayout: React.FC<PortalLayoutProps> = ({ role, children }) =>
           >
             <Menu className="w-6 h-6" />
           </button>
-          <span className="font-display font-extrabold text-lg text-white">
+          <Link
+            to="/"
+            className="font-display font-extrabold text-lg text-white hover:opacity-90 transition-opacity"
+            title="Go to Main Dashboard"
+          >
             Earnest<span className="text-[#FF3366]">.</span>
-          </span>
+          </Link>
           <span
             className={`text-[10px] font-semibold px-2 py-0.5 rounded-full border ${roleMeta.bg}`}
           >

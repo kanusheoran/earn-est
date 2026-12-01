@@ -119,7 +119,7 @@ export const CoordinatorSidebar: React.FC<SidebarProps> = ({
     <PortalSidebarShell
       portalLabel="Coordinator"
       portalTheme="coordinator"
-      homeTo="/coordinator/dashboard"
+      homeTo="/"
       groups={groups}
       isCollapsed={isCollapsed}
       onToggleCollapse={onToggleCollapse}

@@ -100,7 +100,7 @@ export const EnterpriseSidebar: React.FC<SidebarProps> = ({
     <PortalSidebarShell
       portalLabel="Enterprise"
       portalTheme="enterprise"
-      homeTo="/enterprise/dashboard"
+      homeTo="/"
       groups={groups}
       isCollapsed={isCollapsed}
       onToggleCollapse={onToggleCollapse}

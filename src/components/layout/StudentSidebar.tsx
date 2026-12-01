@@ -170,7 +170,7 @@ export const StudentSidebar: React.FC<SidebarProps> = ({
     <PortalSidebarShell
       portalLabel="Student"
       portalTheme="student"
-      homeTo="/student/dashboard"
+      homeTo="/"
       groups={groups}
       isCollapsed={isCollapsed}
       onToggleCollapse={onToggleCollapse}

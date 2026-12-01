@@ -1,5 +1,5 @@
 import React, { useState, useRef } from 'react';
-import { NavLink } from 'react-router-dom';
+import { Link, NavLink } from 'react-router-dom';
 import { PanelLeftClose, PanelLeftOpen, LogOut, X } from 'lucide-react';
 
 export interface SidebarNavItem {
@@ -151,14 +151,19 @@ export const PortalSidebarShell: React.FC<PortalSidebarShellProps> = ({
             effectiveCollapsed ? 'flex-col gap-2.5 px-3 py-4' : 'justify-between px-4 py-4'
           }`}
         >
-          <NavLink
+          <Link
             to={homeTo}
-            onClick={onCloseMobile}
-            className="flex items-center gap-3 min-w-0 group focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FF3366]/70 rounded-xl"
+            onClick={() => {
+              clearTooltip();
+              onCloseMobile?.();
+            }}
+            title="Go to Main Dashboard"
+            aria-label="Earnest Main Dashboard"
+            className="flex items-center gap-3 min-w-0 group cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FF3366]/70 rounded-xl"
             onMouseEnter={(e) =>
               showItemTooltip(e.currentTarget, {
                 label: 'Earnest',
-                description: portalLabel,
+                description: 'Go to Main Dashboard',
               })
             }
             onMouseLeave={clearTooltip}
@@ -169,7 +174,7 @@ export const PortalSidebarShell: React.FC<PortalSidebarShellProps> = ({
 
             {!effectiveCollapsed && (
               <div className="flex flex-col min-w-0">
-                <span className="font-display font-extrabold text-base text-white leading-tight tracking-tight truncate">
+                <span className="font-display font-extrabold text-base text-white leading-tight tracking-tight truncate group-hover:text-rose-100 transition-colors">
                   Earnest
                 </span>
                 <span
@@ -179,7 +184,7 @@ export const PortalSidebarShell: React.FC<PortalSidebarShellProps> = ({
                 </span>
               </div>
             )}
-          </NavLink>
+          </Link>
 
           {isMobileDrawer && onCloseMobile ? (
             <button
