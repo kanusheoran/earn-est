@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🎓 Earnest (`E.`)
+# Earnest (`E.`)
 ### *Your Skills. Your Work. Your Earnings.*
 
 **India's Premier University Student Micro-Freelancing & Academic Tracking Platform**
@@ -19,7 +19,7 @@
 
 ---
 
-## 📖 Overview
+##  Overview
 
 **Earnest** is a modern, tripartite campus ecosystem designed to empower university students in India to take on paid, verified micro-freelancing projects with top industry enterprises — while strictly protecting their academic standing.
 
@@ -27,7 +27,7 @@ Traditional freelancing often leads to student burnout, lecture absenteeism, and
 
 ---
 
-## 🛡️ Academic Safeguards Engine
+## Academic Safeguards Engine
 
 Earnest prioritizes education over work with four automated guardrails:
 
@@ -42,10 +42,10 @@ Earnest prioritizes education over work with four automated guardrails:
 └────────────────────────────────────────────────────────────────────────┘
 ```
 
-1. **⏱️ 20-Hour Monthly Ceiling**: Automatically caps work at 20 hours per calendar month (~5 hours/week). Once reached, applications freeze until the next month.
-2. **🎓 7.0 CGPA Minimum Threshold**: Based on the 10-point Indian university grading scale. If a student's semester CGPA drops below 7.0, an *Academic Recovery Hold* is automatically applied.
-3. **📚 Exam Blackout Windows**: Application submissions and project deliverables automatically pause 14 days before mid-semester and end-semester finals.
-4. **🏛️ Faculty Audit Gateway**: Enterprise stipends are pre-funded into escrow. University coordinators must audit and sign off on completed deliverables before INR funds are released to student UPI / bank accounts.
+1. ** 20-Hour Monthly Ceiling**: Automatically caps work at 20 hours per calendar month (~5 hours/week). Once reached, applications freeze until the next month.
+2. ** 7.0 CGPA Minimum Threshold**: Based on the 10-point Indian university grading scale. If a student's semester CGPA drops below 7.0, an *Academic Recovery Hold* is automatically applied.
+3. ** Exam Blackout Windows**: Application submissions and project deliverables automatically pause 14 days before mid-semester and end-semester finals.
+4. ** Faculty Audit Gateway**: Enterprise stipends are pre-funded into escrow. University coordinators must audit and sign off on completed deliverables before INR funds are released to student UPI / bank accounts.
 
 ---
 
@@ -53,27 +53,27 @@ Earnest prioritizes education over work with four automated guardrails:
 
 Earnest keeps student, university coordinator, and enterprise partner workflows cleanly separated with dedicated role-based consoles:
 
-### 1. 🎓 Student Opportunity Portal
+### 1.  Student Opportunity Portal
 - **Smart Opportunity Discovery**: Search vetted deliverables tailored by degree (B.Tech, B.Des, BBA) and semester availability.
 - **Milestone & Hour Logging**: Submit deliverable evidence and track hourly logs within the 20h monthly limit.
 - **Live Safe Work Gauge**: Visual progress bars showing remaining safe hours and CGPA standing.
 - **Protected Earnings Ledger**: Track pending, approved, and disbursed stipends in Indian Rupees (₹).
 - **Official Work Transcripts**: Generate university-certified transcripts of completed industry work.
 
-### 2. 🏛️ University Coordinator Console
+### 2.  University Coordinator Console
 - **Student Roster & Health**: Comprehensive directory of all participating students with live CGPA and monthly hour usage.
 - **Milestone Certification Queue**: One-click review and digital sign-off of student deliverables before escrow payout.
 - **Policy Settings**: Customize institutional CGPA thresholds, monthly hour limits, and approved industry partners.
 - **Compliance & Accreditation**: Export audit-ready reports aligned with AICTE & UGC work-integrated learning directives.
 
-### 3. 🏢 Enterprise Partner Hub
+### 3.  Enterprise Partner Hub
 - **Structured Project Creator**: Post deliverables with milestone definitions, skill requirements, and escrow budgets.
 - **Pre-Screened Talent Pool**: Review applications from verified students with faculty-authenticated academic standing.
 - **Milestone Escrow Manager**: Pre-fund stipends securely and review student handoffs on an agreed timeline.
 
 ---
 
-## 🎨 Visual Identity & Design System
+##  Visual Identity & Design System
 
 Earnest features an original, art-directed visual identity inspired by modern editorial and illustrated product interfaces:
 
@@ -88,7 +88,7 @@ Earnest features an original, art-directed visual identity inspired by modern ed
 
 ---
 
-## 💻 Tech Stack
+##  Tech Stack
 
 | Layer | Technologies |
 | :--- | :--- |
@@ -101,7 +101,7 @@ Earnest features an original, art-directed visual identity inspired by modern ed
 
 ---
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Prerequisites
 - [Node.js](https://nodejs.org/) (version `18.0.0` or higher)
@@ -139,7 +139,7 @@ The output files will be generated in the `dist/` directory, ready to deploy to 
 
 ---
 
-## 👥 Default Test Personas
+##  Default Test Personas
 
 For rapid testing and evaluation, Earnest comes pre-loaded with realistic Indian personas and active data:
 
@@ -155,7 +155,7 @@ For rapid testing and evaluation, Earnest comes pre-loaded with realistic Indian
 
 ---
 
-## 📁 Project Directory Structure
+##  Project Directory Structure
 
 ```text
 earn-est/
@@ -189,4 +189,4 @@ earn-est/
 
 ## 📄 License & Attribution
 
-This project is open-source under the [MIT License](LICENSE). Built for Indian university ecosystems in compliance with national student work-learning frameworks.
+My project is open-source under the [MIT License](LICENSE). Built for Indian university ecosystems in compliance with national student work-learning frameworks.
